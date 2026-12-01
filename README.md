@@ -19,10 +19,6 @@ I build production web apps, and I help teams turn generative AI and n8n automat
 | 🤖 **Generative AI** | Training teams to use LLMs for real work |
 | ⚙️ **n8n Automation** | Automated workflows that teams can maintain |
 
-## 🏢 Berkoding
-
-I run [Berkoding](https://berkoding.com), a software house in Jakarta for startups and UMKM — web & mobile apps, business systems (ERP / CRM / HRIS), AI agents, and legacy modernization. First version in weeks, not months.
-
 ## Tech stack I like
 
 ![TanStack](https://img.shields.io/badge/TanStack-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
